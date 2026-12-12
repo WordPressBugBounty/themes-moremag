@@ -5,7 +5,7 @@ Author:     AF themes
 Author URI: https://afthemes.com/
 Description: MoreMag is a dynamic, magazine-centric WordPress child theme on the MoreNews framework for bloggers and editorial publishers. It includes 9+ custom widgets, specialized widget sections, and customizable banner options with light/dark reading modes. The theme features a header and footer builder and is fully compatible with the Block Editor and Elementor for high-visibility site design. Optimized for speed and Core Web Vitals, it integrates with WooCommerce for digital subscriptions and shops. It is translation-ready with RTL support, providing a professional platform for modern magazines. https://afthemes.com/products/moremag/
 Template: morenews
-Version: 2.2.2
+Version: 2.2.3
 Requires at least: 4.0
 Requires PHP: 5.0
 Tested up to: 7.1
@@ -112,6 +112,7 @@ article.sticky .af-double-column.no-post-image .read-single > div.read-img::befo
     border-color: unset;
 }
 table.wc-block-cart-items tr:last-child td{border-bottom: none;}
+a:hover {outline: none; color: inherit;}
 /* .wp-block-comment-content a,
 .comments-area .comment-content a,
 .widget_text a,
